@@ -18,7 +18,7 @@ steps:
 - script: |
     npm install
     npx playwright install --with-deps
-    npx playwright test test/Playwright01.spec.ts --project=chromium
+    npx playwright test tests/Playwright01.spec.ts --project=chromium
   displayName: 'Installing Playwright, Browsers & running...'
 
 - task: PublishBuildArtifacts@1
